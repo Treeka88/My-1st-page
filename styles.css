@@ -1,0 +1,261 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: georgia, Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+html{
+    height: 100%;
+    scroll-behavior: smooth;
+}
+body{
+    background: #12141c;
+    color: #fff;
+}
+
+
+/* ....header section */
+header{ 
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    padding: 2px 1% ;
+    border-bottom: 1px solid transparent;
+    transition: all .40 ease;
+}
+#header-img{
+    width: 50px;
+    height: auto;
+    border-radius: 50%;
+}
+.Navbar{
+    display: flex;
+    list-style-type: none;
+}
+.Navbar a{
+    color: #f4f3ee;
+    font-size: medium;
+    font-weight: 400;
+    padding: 10px 25px;
+    margin: 0 2px;
+    border-radius: 0.5px;
+    transition: all .40s ease;
+}
+.Navbar a:hover{
+    background: #ff0000;
+    color: wheat;
+}
+/* this applies for all sections */
+section{
+    padding: 120px 12% 90px;
+}
+
+/* ------the first section----- */
+.home{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    justify-content: flex-start;
+}
+.personal-Info{
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    color: rgb(198, 226, 226);
+    gap: 10rem;
+}
+#home-img{
+    width: 250px;
+    max-width: 450px;
+    border-radius: 50%;
+}
+.btn{
+    display: inline-block;
+    background: red;
+    padding: 14px 40px;
+    border-radius: 0.5rem;
+    color: rgb(226, 220, 204);
+    margin: 30px;
+    transition: all .40s ease;
+}
+.btn:hover{
+    background: transparent;
+    color: whitesmoke;
+    border-radius: 0.5rem;
+    transform: scale(1.01) translateY(-5px);
+    border: 1px solid red;
+}
+span{
+    color: #ff0000;
+    font-weight: 800;
+}
+/* -----the second section---- */
+.about-me{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 5rem;
+}
+.about-me h5{
+    color: red;
+    font-size: 18px;
+    font-weight: 500;
+}
+.about-me p{
+    font-size: 15px;
+}
+.about-gr{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    gap: 3px;
+    font-size: 18px;
+
+}
+#about-img{
+    width: 250px;
+    border-radius: 50%;
+}
+
+/*  ------the third section----- */
+.main-text{
+    text-align: center;
+}
+.main-text h4{
+    color: #ff0000;
+    font-size: larger;
+    font-weight: 700;
+}
+.services-content{
+    padding: 45px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+}
+.box{
+    padding: 45px;
+    border-radius: 5px;
+    background: #495057;
+    border: 1px solid #dee2e6;
+    transition: all .40s ease;
+    cursor: pointer;
+}
+.box:hover{
+    transform: scale(1.01) translateY(-5px);
+    border-top: 2px solid red;
+    border-bottom: 2px solid red;
+}
+.box:hover h4{
+    color: #003566;
+}
+#S-img{
+    width: 50px;
+}
+
+
+/*  ------the fourth section----- */
+.Contact-me{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    gap: 10rem;
+}
+.main-info  h2{
+    color: #ff0000;
+    font-weight: 400;
+}
+.main-info h4{
+    color: mediumorchid;
+    line-height: 20px;
+    margin-bottom: .5rem;
+}
+.main-info h5{
+    text-decoration: underline;
+    margin-bottom: .5rem;
+    transition: all .60s ease;
+    cursor: pointer;
+}
+.main-info h5:hover{
+    transform: scale(1.01) translateY(-5px);
+    color: #ff0000;
+}
+
+.icon{
+    background: #495057;
+    margin-top: 11px;
+    padding: 3px;
+    border-radius: 0.5rem;
+}
+.icon:hover{
+    transform: scale(1.01) translateY(-3px) translateZ(1px);
+    background: rgb(245, 104, 53);
+}
+.contact-box {
+    position: relative;
+}
+.contact-box  input, textarea{
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 18px;
+    background: #2b2e3d;
+    color: whitesmoke;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 3px;
+    border-radius: 0.5rem;
+}
+.contact-box .send{
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 400;
+    background: red;
+    color: whitesmoke;
+    width: 140px;
+    transition: all .40s ease;
+    cursor: pointer;
+}
+.contact-box .send:hover{
+    transform: scale(1.01) translateY(-4px);
+    background: transparent;
+    border: 1px solid red;
+}
+
+/* last text */
+
+.last-text{
+    text-align: center;
+    background: #12141c;
+    color:#495057;
+    padding: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.top{
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+}
+.top img{
+    background: rgb(245, 104, 53);
+    border-radius: 9px;
+    padding: 6px;
+}
